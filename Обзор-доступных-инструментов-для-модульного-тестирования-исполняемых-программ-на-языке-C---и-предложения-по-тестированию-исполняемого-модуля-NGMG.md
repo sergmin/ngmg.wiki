@@ -18,4 +18,5 @@ AceUnit (Advanced C и Embedded Unit) позиционирует себя как
 ## Предложения по тестированию исполняемого модуля NGMG.
 Для тестирования исполняемого модуля предлагается использовать Visual Studio, т.к. данная среда тестирования общедоступна, бесплатная и удобная.
 Чтобы выполнить тестирование, необходимо пошагово выполнить действия из руководства. [Перейти на страницу по руководству](https://learn.microsoft.com/ru-ru/visualstudio/test/writing-unit-tests-for-c-cpp?view=vs-2022)
+
 [Использование платформы модульного тестирования Майкрософт для C++ в Visual Studio](https://learn.microsoft.com/ru-ru/visualstudio/test/how-to-use-microsoft-test-framework-for-cpp?view=vs-2022&viewFallbackFrom=vs-2015)
