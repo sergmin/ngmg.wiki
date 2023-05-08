@@ -31,9 +31,9 @@
        Документы формата PDF
 ## 4.2 Ответственные за преобразование и размещение документов
 * [1. Спецификация](https://github.com/sergmin/ngmg/wiki/%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F) ([Акулина Людмила](https://github.com/AkulinaLyudmila))
-* [2. Текст программы](https://github.com/sergmin/ngmg/tree/main/Sources/ngmg)([Налчаджян Мариам](https://github.com/MariamNalchajyan))
+* [2. Текст программы](https://github.com/sergmin/ngmg/tree/main/Sources/ngmg) ([Налчаджян Мариам](https://github.com/MariamNalchajyan))
 * [3. Описание программы ](https://github.com/sergmin/ngmg/wiki/%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D1%8B) ([Акулина Людмила](https://github.com/AkulinaLyudmila))
 * [4. Описание применения ](https://github.com/sergmin/ngmg/wiki/%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F) ([Налчаджян Мариам](https://github.com/MariamNalchajyan))
-* [5. Руководство программиста](https://github.com/sergmin/ngmg/wiki/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%81%D1%82%D0%B0)([Туркин Игорь](https://github.com/turkin812))
+* [5. Руководство программиста](https://github.com/sergmin/ngmg/wiki/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%81%D1%82%D0%B0) ([Туркин Игорь](https://github.com/turkin812))
 ## 4.3 Частота обновления документов
-Документы обновляются каждый раз, при запуске [скрипта](https://github.com/sergmin/ngmg/blob/main/Nalchajyan/UpdateDocuments.bat)
+Документы обновляются каждый раз, при запуске [скрипта](https://github.com/sergmin/ngmg/blob/main/Nalchajyan/UpdateDocuments.bat), минимум - раз в неделю.
