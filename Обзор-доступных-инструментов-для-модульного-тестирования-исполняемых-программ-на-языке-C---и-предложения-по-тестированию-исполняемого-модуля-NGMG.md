@@ -20,3 +20,6 @@ AceUnit (Advanced C и Embedded Unit) позиционирует себя как
 Чтобы выполнить тестирование, необходимо пошагово выполнить действия из руководства. [Перейти на страницу по руководству](https://learn.microsoft.com/ru-ru/visualstudio/test/writing-unit-tests-for-c-cpp?view=vs-2022)
 
 [Использование платформы модульного тестирования Майкрософт для C++ в Visual Studio](https://learn.microsoft.com/ru-ru/visualstudio/test/how-to-use-microsoft-test-framework-for-cpp?view=vs-2022&viewFallbackFrom=vs-2015)
+
+## Пример по тестированию.
+[Ссылка на описание](https://vscode.ru/prog-lessons/modulnoe-testirovanie-v-visual-studio.html?ysclid=lhgiam9hit904660356)
